@@ -1,0 +1,11 @@
+*.kicad_prl
+*.lck
+*.bak
+~*
+fp-info-cache
+*-backups/
+*gerber*
+*.gbr
+*.drl
+*.gbrjob
+JLCPCB/
