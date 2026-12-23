@@ -10,6 +10,8 @@ A four-band shelving and peak filter for Loudest Warning 4U (banana jacks), with
 
 Download [`bom/ibom.html`](bom/ibom.html) and open it in a browser. Click a part to see where it goes, and tick parts off as you place them. The "Fitted" column shows which parts are meant for JLCPCB assembly and which are soldered by hand.
 
+The "Mouser" column links to a Mouser search for each part. Where the JLCPCB part is a brand Mouser may not carry, the link is for an equivalent with the same value and package. Check stock and size before you order.
+
 ## Files
 
 | What | Where |
